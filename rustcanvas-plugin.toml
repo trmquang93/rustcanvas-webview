@@ -5,7 +5,7 @@
 name = "rustcanvas-webview"              # crate name (Cargo package)
 ns = "webview"                     # namespace of every call and event; equal in the Rust, Swift and Kotlin halves
 api = 1                            # wire version: bump when ops or json change; all halves must agree
-version = "0.1.0"                  # crate = Swift package tag (v<version>) = Maven version
+version = "0.1.1"                  # crate = Swift package tag (v<version>) = Maven version
 requires_rustcanvas_api = 1              # the lowest rustcanvas PLUGIN_API this plugin works with
 description = "A web view (inline html or allow-listed origins) as a native widget for rustcanvas apps"
 license = "MIT OR Apache-2.0"

@@ -1,6 +1,6 @@
 [package]
 name = "rustcanvas-webview"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "A web view (inline html or allow-listed origins) as a native widget for rustcanvas apps"
 license = "MIT OR Apache-2.0"

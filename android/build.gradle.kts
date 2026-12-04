@@ -6,7 +6,7 @@ plugins {
 }
 
 // `rustcanvas plugin publish` rewrites this line; it equals `version` in rustcanvas-plugin.toml.
-version = "0.1.0"
+version = "0.1.1"
 group = "io.github.trmquang93.rustcanvas"
 
 android {
